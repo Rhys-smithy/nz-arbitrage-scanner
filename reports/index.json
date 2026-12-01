@@ -1,7 +1,13 @@
 {
-  "generated_at": "2026-11-29T23:45:26Z",
+  "generated_at": "2026-12-01T08:24:22Z",
   "count": 60,
   "reports": [
+    {
+      "csv": "opportunities_20261201_0821.csv",
+      "xlsx": "opportunities_20261201_0821.xlsx",
+      "timestamp": "2026-12-01T08:21",
+      "rows": 11
+    },
     {
       "csv": "opportunities_20261129_2344.csv",
       "xlsx": "opportunities_20261129_2344.xlsx",
@@ -355,12 +361,6 @@
       "xlsx": "opportunities_20260930_2154.xlsx",
       "timestamp": "2026-09-30T21:54",
       "rows": 13
-    },
-    {
-      "csv": "opportunities_20260929_2152.csv",
-      "xlsx": "opportunities_20260929_2152.xlsx",
-      "timestamp": "2026-09-29T21:52",
-      "rows": 7
     }
   ]
 }
