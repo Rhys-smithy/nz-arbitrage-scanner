@@ -1,7 +1,15 @@
 {
-  "generated_at": "2026-12-19T21:02:10+00:00",
-  "count": 128,
+  "generated_at": "2026-12-20T21:12:14+00:00",
+  "count": 129,
   "reports": [
+    {
+      "json": "discovery_20261220_211214.json",
+      "run_timestamp": "2026-12-20T21:12:14+00:00",
+      "opportunity_count": 44,
+      "decision_counts": {
+        "WATCH": 44
+      }
+    },
     {
       "json": "discovery_20261219_210210.json",
       "run_timestamp": "2026-12-19T21:02:10+00:00",
